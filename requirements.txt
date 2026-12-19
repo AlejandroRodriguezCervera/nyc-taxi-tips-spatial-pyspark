@@ -1,0 +1,7 @@
+# Databricks Serverless (environment v5) already ships PySpark 4.1 and native ST_* functions.
+pyspark==4.1.0
+apache-sedona==1.9.0   # only for local runs
+folium==0.20.0
+geopandas==1.1.2
+pandas
+numpy

@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+runs/
+*.parquet
+.DS_Store
+data/yellow_tripdata_*.csv
